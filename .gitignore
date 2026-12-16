@@ -1,0 +1,24 @@
+# Dépendances / artefacts locaux
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environnement (ne jamais committer de secrets)
+.env
+.env.*
+!.env.example
+
+# Sorties générées par les workflows
+dist/
+cache/
+
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

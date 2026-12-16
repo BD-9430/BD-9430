@@ -1,0 +1,68 @@
+name: Waka Readme
+
+on:
+  # Déclenchement manuel depuis l'onglet "Actions".
+  workflow_dispatch:
+
+  schedule:
+    # Minuit à Paris = 23:00 UTC en hiver (UTC+1) et 22:00 UTC en été (UTC+2).
+    # Un cron unique ne peut pas varier selon la saison : on cale sur l'heure d'hiver.
+    # '3 23 * * *'  ->  00:03 à Paris en hiver  /  01:03 à Paris en été
+    # Minute 3 plutôt que 0 : GitHub recommande d'éviter le début d'heure, saturé.
+    - cron: '3 23 * * *'
+
+# L'action modifie README.md : droit d'écriture sur le contenu nécessaire.
+permissions:
+  contents: write
+
+concurrency:
+  group: waka-readme
+  cancel-in-progress: true
+
+jobs:
+  update-readme:
+    name: WakaReadme DevMetrics
+    runs-on: ubuntu-latest
+    steps:
+      - uses: anmol098/waka-readme-stats@master
+        with:
+          # WakaTime API (secret obligatoire).
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+
+          # Token GitHub avec le scope "repo" (secret obligatoire) : sert à lire
+          # tes statistiques de commits sur l'ensemble de tes dépôts.
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+
+          # Langue des libellés : "fr" est bien présent dans translation.json.
+          LOCALE: "fr"
+
+          # ---- Sections affichées -------------------------------------------------
+          SHOW_LANGUAGE: "True"            # Langages de programmation
+          SHOW_AI_CODE_TIME: "True"        # Badge "AI Code Time"
+          SHOW_COMMIT: "True"              # Répartition matin / journée / soirée / nuit
+          SHOW_TIMEZONE: "True"            # Affiche le fuseau (issu de ton compte WakaTime)
+
+          SHOW_PROJECTS: "False"
+          SHOW_EDITORS: "False"
+          SHOW_OS: "False"
+          # Correction : la valeur d'origine était "Flase" (faute de frappe).
+          # L'action ne reconnaît que true/1/t/y/yes — "Flase" était donc lu comme "False"
+          # par accident. On écrit explicitement "False".
+          SHOW_LANGUAGE_PER_REPO: "False"
+          SHOW_LOC_CHART: "False"
+          SHOW_SHORT_INFO: "False"
+          SHOW_PROFILE_VIEWS: "False"
+          SHOW_LINES_OF_CODE: "False"
+          SHOW_TOTAL_CODE_TIME: "False"
+          SHOW_AI_CODING: "False"
+          SHOW_DAYS_OF_WEEK: "False"
+
+          # Date de mise à jour.
+          # L'action ajoute de toute façon le suffixe " UTC" en dur dans son code :
+          # on garde donc un format 24 h explicite et lisible.
+          SHOW_UPDATED_DATE: "True"
+          UPDATED_DATE_FORMAT: "%d/%m/%Y %H:%M:%S"
+
+          # Logs détaillés : mis à "False" maintenant que le premier run est validé.
+          DEBUG_LOGGING: "False"
+
