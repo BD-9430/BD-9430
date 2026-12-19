@@ -41,6 +41,8 @@ Hi, my name is BD-9430, I'm a junior IT Enthusiast from France. My username is b
 ![](/assets/images/horizontal-divider-gradient.gif)
 
 <!--START_SECTION:waka-->
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-14%20hrs%2053%20mins-blue?style=flat)
+
 **Je suis un 🐤 du matin** 
 
 ```text
@@ -57,11 +59,15 @@ Hi, my name is BD-9430, I'm a junior IT Enthusiast from France. My username is b
 🕑︎ Fuseau horaire: Europe/Paris
 
 💬 Langages: 
-Aucune activité enregistrée cette semaine
+Markdown                 9 mins              ██████████████░░░░░░░░░░░   57.91 % 
+YAML                     3 mins              ██████░░░░░░░░░░░░░░░░░░░   23.26 % 
+JavaScript               1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
+Other                    1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   07.34 % 
+HTML                     0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
 ```
 
 
- Last Updated on 18/12/2026 01:58:25 UTC
+ Last Updated on 19/12/2026 01:55:34 UTC
 <!--END_SECTION:waka-->
 
 </div>
