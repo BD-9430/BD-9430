@@ -41,15 +41,15 @@ Hi, my name is BD-9430, I'm a junior IT Enthusiast from France. My username is b
 ![](/assets/images/horizontal-divider-gradient.gif)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-14%20hrs%2055%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-14%20hrs%2058%20mins-blue?style=flat)
 
 **Je suis un 🐤 du matin** 
 
 ```text
-🌞 Matin                  7 commits           ███████████████░░░░░░░░░░   58.33 % 
-🌆 Journée                3 commits           ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
-🌃 Soirée                 1 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
-🌙 Nuit                   1 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
+🌞 Matin                  7 commits           ████████████░░░░░░░░░░░░░   50.00 % 
+🌆 Journée                3 commits           █████░░░░░░░░░░░░░░░░░░░░   21.43 % 
+🌃 Soirée                 1 commits           ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+🌙 Nuit                   3 commits           █████░░░░░░░░░░░░░░░░░░░░   21.43 % 
 ```
 
 
@@ -59,15 +59,11 @@ Hi, my name is BD-9430, I'm a junior IT Enthusiast from France. My username is b
 🕑︎ Fuseau horaire: Europe/Paris
 
 💬 Langages: 
-Markdown                 9 mins              █████████████░░░░░░░░░░░░   53.42 % 
-YAML                     3 mins              █████░░░░░░░░░░░░░░░░░░░░   21.46 % 
-Other                    2 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.53 % 
-JavaScript               1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   07.76 % 
-HTML                     0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.73 % 
+Other                    4 mins              █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 25/12/2026 02:54:55 UTC
+ Last Updated on 26/12/2026 02:47:43 UTC
 <!--END_SECTION:waka-->
 
 </div>
